@@ -3,485 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Readiness Assessment | ReinventOps Group</title>
-  <meta name="description" content="See where your company stands with AI... and where your biggest workflow opportunities may be.">
-  <link rel="canonical" href="https://reinventops.com">
-
-  <!-- Social sharing: Open Graph (LinkedIn, iMessage, Slack, Facebook, WhatsApp) -->
+  <title>ReinventOps Group | AI and automation for small and growing businesses</title>
+  <meta name="description" content="We find the workflow costing your business the most, put a real number on it, and build the AI and automation that fixes it. Free 30-minute call.">
+  <link rel="canonical" href="https://reinventops.com/">
   <meta property="og:site_name" content="ReinventOps Group">
-  <meta property="og:title" content="AI Readiness Assessment | ReinventOps Group">
-  <meta property="og:description" content="See where your company stands with AI... and where your biggest workflow opportunities may be.">
+  <meta property="og:title" content="ReinventOps Group | AI and automation for small and growing businesses">
+  <meta property="og:description" content="We find the workflow costing your business the most, put a real number on it, and build the AI and automation that fixes it. Free 30-minute call.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reinventops.com">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://reinventops.com/">
   <meta property="og:image" content="https://reinventops.com/assets/images/og-card-v3.png">
-  <meta property="og:image:secure_url" content="https://reinventops.com/assets/images/og-card-v3.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ReinventOps Group — AI Readiness Assessment. Your company has an AI identity. Find out what it is. Free, 2 minutes, instant result.">
-
-  <!-- Social sharing: Twitter/X card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI Readiness Assessment | ReinventOps Group">
-  <meta name="twitter:description" content="See where your company stands with AI... and where your biggest workflow opportunities may be.">
-  <meta name="twitter:image" content="https://reinventops.com/assets/images/og-card-v3.png">
-  <meta name="twitter:image:alt" content="ReinventOps Group — AI Readiness Assessment.">
-
-  <!-- Icons: what replaces the generic compass in a browser tab and an iMessage fallback -->
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/icon-512.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
   <meta name="theme-color" content="#0F3D37">
-
-  <style>
-  /* === DESIGN TOKENS === */
-  :root {
-    --bg:             #FFFFFF;
-    --bg-surface:     #FFFFFF;
-    --bg-raised:      #E8ECF0;
-    --text-primary:   #2E3338;
-    --text-secondary: #4A545E;
-    --text-muted:     #8FA3B5;
-    --accent:         #0F3D37;
-    --accent-light:   #1B5C52;
-    --accent-glow:    rgba(15, 61, 55, 0.08);
-    --cta:            #0F3D37;
-    --cta-hover:      #1B5C52;
-    --cta-text:       #FFFFFF;
-    --cta-shadow:     rgba(15, 61, 55, 0.32);
-    --border:         rgba(15, 61, 55, 0.12);
-  }
-
-  /* === RESET & BASE === */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--text-primary);
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-
-  /* === NAV === */
-  nav {
-    position: fixed;
-    inset: 0 0 auto 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.25rem 2.5rem;
-  }
-  .nav-brand {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--accent-light);
-  }
-  .nav-link {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--text-muted);
-    text-decoration: none;
-    letter-spacing: 0.02em;
-    transition: color 0.2s;
-  }
-  .nav-link:hover { color: var(--text-primary); }
-
-  /* === SHARED TYPOGRAPHY === */
-  .eyebrow {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--accent-light);
-  }
-
-  /* === HERO === */
-  .hero {
-    min-height: 100svh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 9rem 2rem 5rem;
-    position: relative;
-    overflow: hidden;
-    background: var(--bg);
-  }
-
-  .hero .eyebrow {
-    margin-bottom: 1.75rem;
-    position: relative;
-    opacity: 0;
-    animation: riseIn 0.55s ease forwards 0.1s;
-  }
-  .hero-h1 {
-    font-size: clamp(2.5rem, 6vw, 4.4rem);
-    font-weight: 900;
-    letter-spacing: -0.035em;
-    line-height: 1.05;
-    color: var(--text-primary);
-    max-width: 15ch;
-    margin: 0 auto 1.5rem;
-    text-wrap: balance;
-    position: relative;
-    opacity: 0;
-    animation: riseIn 0.55s ease forwards 0.25s;
-  }
-  .accent-word {
-    color: var(--accent);
-  }
-  .hero-sub {
-    font-size: 1.05rem;
-    color: var(--text-secondary);
-    max-width: 50ch;
-    margin: 0 auto 2.75rem;
-    line-height: 1.78;
-    position: relative;
-    opacity: 0;
-    animation: riseIn 0.55s ease forwards 0.4s;
-  }
-  .hero-actions {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.25rem;
-    position: relative;
-    opacity: 0;
-    animation: riseIn 0.55s ease forwards 0.55s;
-  }
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    background: var(--cta);
-    color: var(--cta-text);
-    font-family: inherit;
-    font-size: 0.98rem;
-    font-weight: 700;
-    letter-spacing: 0.01em;
-    padding: 0.875rem 2.25rem;
-    border: none;
-    border-radius: 4px;
-    text-decoration: none;
-    cursor: pointer;
-    box-shadow: 0 4px 22px var(--cta-shadow);
-    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-  }
-  .btn-primary:hover {
-    background: var(--cta-hover);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 32px var(--cta-shadow);
-  }
-  .btn-primary:focus-visible {
-    outline: 2px solid var(--cta);
-    outline-offset: 3px;
-  }
-  .btn-arrow { transition: transform 0.2s; display: inline-block; }
-  .btn-primary:hover .btn-arrow { transform: translateX(3px); }
-
-  .meta-row {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .meta-item {
-    font-size: 0.76rem;
-    font-weight: 500;
-    color: var(--text-muted);
-    letter-spacing: 0.03em;
-  }
-  .meta-sep {
-    width: 3px; height: 3px;
-    border-radius: 50%;
-    background: var(--text-muted);
-    opacity: 0.4;
-    flex-shrink: 0;
-  }
-
-  /* === MYSTERY CARDS === */
-  .mystery {
-    padding: 0 2rem 7rem;
-    text-align: center;
-    background: var(--bg);
-  }
-  .mystery .eyebrow {
-    color: var(--text-muted);
-    margin-bottom: 2.5rem;
-  }
-  .archetype-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-    max-width: 660px;
-    margin: 0 auto 1.75rem;
-  }
-  .archetype-card {
-    aspect-ratio: 2 / 3;
-    border-radius: 10px;
-    position: relative;
-    overflow: hidden;
-    cursor: default;
-    background-size: cover;
-    background-position: center;
-    box-shadow: 0 8px 36px rgba(15, 61, 55, 0.28);
-    transition: transform 0.3s ease;
-    animation: cardFloat 7s ease-in-out infinite;
-  }
-  .archetype-card:hover {
-    transform: translateY(-6px) scale(1.02);
-    animation-play-state: paused;
-  }
-  .ac-1 {
-    background-image: linear-gradient(rgba(15, 61, 55, 0.58), rgba(15, 61, 55, 0.58)), url('assets/images/archetype-spectator.jpg');
-    animation-delay: 0s;
-  }
-  .ac-2 {
-    background-image: linear-gradient(rgba(15, 61, 55, 0.58), rgba(15, 61, 55, 0.58)), url('assets/images/archetype-explorer.jpg');
-    animation-delay: 1.4s;
-  }
-  .ac-3 {
-    background-image: linear-gradient(rgba(15, 61, 55, 0.58), rgba(15, 61, 55, 0.58)), url('assets/images/archetype-builder.jpg');
-    animation-delay: 2.8s;
-  }
-  .ac-4 {
-    background-image: linear-gradient(rgba(15, 61, 55, 0.58), rgba(15, 61, 55, 0.58)), url('assets/images/archetype-architect.jpg');
-    animation-delay: 4.2s;
-  }
-  .mystery-caption {
-    font-size: 0.95rem;
-    color: var(--text-secondary);
-    max-width: 38ch;
-    margin: 0 auto;
-    line-height: 1.68;
-  }
-  .mystery-caption strong {
-    color: var(--text-primary);
-    font-weight: 700;
-  }
-
-  /* === DISCOVER === */
-  .discover {
-    background: var(--bg);
-    padding: 5rem 2rem;
-    border-top: 1px solid var(--border);
-  }
-  .discover-inner { max-width: 960px; margin: 0 auto; }
-  .discover-header { text-align: center; margin-bottom: 3.5rem; }
-  .discover-header .eyebrow { margin-bottom: 0.75rem; }
-  .section-title {
-    font-size: clamp(1.75rem, 3.5vw, 2.6rem);
-    font-weight: 800;
-    letter-spacing: -0.025em;
-    line-height: 1.12;
-    color: var(--text-primary);
-    text-wrap: balance;
-  }
-  .discover-header .section-title { max-width: 26ch; margin: 0 auto; }
-  .find-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
-  }
-  .find-card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border);
-    border-top: 3px solid var(--accent);
-    border-radius: 0 0 8px 8px;
-    padding: 2rem 1.75rem;
-    text-align: center;
-  }
-  .find-title {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text-primary);
-    margin-bottom: 0.65rem;
-    line-height: 1.3;
-  }
-  .find-body {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
-    line-height: 1.75;
-  }
-
-  /* === FOR + SHARE === */
-  .for-section {
-    padding: 6rem 2rem;
-    background: var(--bg-surface);
-    border-top: 1px solid var(--border);
-  }
-  .for-inner {
-    max-width: 880px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 5rem;
-    align-items: start;
-  }
-  .for-left .eyebrow { margin-bottom: 0.75rem; }
-  .for-left .section-title { margin-bottom: 1.25rem; }
-  .for-left p {
-    font-size: 0.92rem;
-    color: var(--text-secondary);
-    line-height: 1.82;
-    margin-bottom: 1.75rem;
-  }
-  .audience-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.65rem;
-  }
-  .audience-list li {
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--text-secondary);
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .audience-list li::before {
-    content: '';
-    width: 5px; height: 5px;
-    border-radius: 50%;
-    background: var(--accent);
-    flex-shrink: 0;
-  }
-  .share-panel {
-    background: var(--bg-raised);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 2.25rem 2rem;
-  }
-  .share-panel-title {
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-    margin-bottom: 0.85rem;
-    line-height: 1.25;
-  }
-  .share-panel p {
-    font-size: 0.88rem;
-    color: var(--text-secondary);
-    line-height: 1.8;
-    margin-bottom: 1.5rem;
-  }
-  .share-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .share-tag {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    color: var(--accent-light);
-    background: var(--accent-glow);
-    border-radius: 4px;
-    padding: 0.3rem 0.7rem;
-  }
-
-  /* === FINAL CTA === */
-  .final-cta {
-    padding: 8rem 2rem;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-    background: var(--bg);
-    border-top: 1px solid var(--border);
-  }
-  .final-glow {
-    position: absolute;
-    bottom: -25%; left: 50%;
-    transform: translateX(-50%);
-    width: 700px; height: 500px;
-    background: radial-gradient(ellipse, var(--accent-glow) 0%, transparent 68%);
-    pointer-events: none;
-  }
-  .cta-h2 {
-    font-size: clamp(2rem, 5vw, 3.4rem);
-    font-weight: 900;
-    letter-spacing: -0.033em;
-    line-height: 1.06;
-    color: var(--text-primary);
-    max-width: 18ch;
-    margin: 0 auto 1.25rem;
-    text-wrap: balance;
-  }
-  .final-cta > p {
-    font-size: 1rem;
-    color: var(--text-secondary);
-    max-width: 44ch;
-    margin: 0 auto 2.75rem;
-    line-height: 1.78;
-  }
-
-  /* === FOOTER === */
-  footer {
-    padding: 1.75rem 2rem;
-    border-top: 1px solid var(--border);
-    background: var(--bg);
-    text-align: center;
-  }
-  footer p {
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    letter-spacing: 0.03em;
-  }
-
-  /* === SCROLL REVEAL === */
-  .reveal {
-    opacity: 0;
-    transform: translateY(14px);
-    transition: opacity 0.5s ease, transform 0.5s ease;
-  }
-  .reveal.in-view { opacity: 1; transform: translateY(0); }
-
-  /* === ANIMATIONS === */
-  @keyframes riseIn {
-    from { opacity: 0; transform: translateY(14px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes cardFloat {
-    0%, 100% { transform: translateY(0); }
-    50%       { transform: translateY(-9px); }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
-      scroll-behavior: auto !important;
-    }
-    .hero .eyebrow, .hero-h1, .hero-sub, .hero-actions { opacity: 1; }
-    .reveal { opacity: 1; transform: none; }
-  }
-
-  /* === RESPONSIVE === */
-  @media (max-width: 700px) {
-    nav { padding: 1rem 1.5rem; }
-    .hero { padding: 8rem 1.5rem 5rem; }
-    .mystery { padding-bottom: 5rem; }
-    .archetype-grid { grid-template-columns: repeat(2, 1fr); max-width: 320px; }
-    .find-grid { grid-template-columns: 1fr; }
-    .for-inner { grid-template-columns: 1fr; gap: 3rem; }
-    .meta-row { gap: 0.9rem; }
-  }
-  @media (max-width: 440px) {
-    .hero-h1 { letter-spacing: -0.025em; }
-    .section-title { font-size: 1.75rem; }
-  }
-  </style>
-<!-- Google Analytics 4 — account "ReinventOps Group", property "reinventops.com" -->
-<!-- The Measurement ID appears TWICE below (script src, then gtag config); both must
-     match or the property records nothing while looking installed. To re-check it:
-     Analytics → Admin → Data streams → reinventops.com. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+<!-- Google Analytics 4 (same property as the assessment page: G-FLG1S0R8ZH) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FLG1S0R8ZH"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -489,7 +28,7 @@
   gtag('js', new Date());
   gtag('config', 'G-FLG1S0R8ZH');
 </script>
-
+<!-- LinkedIn Insight Tag (partner 9893588), kept so retargeting audiences keep building -->
 <script type="text/javascript">
 _linkedin_partner_id = "9893588";
 window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
@@ -504,201 +43,242 @@ b.type = "text/javascript";b.async = true;
 b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
 s.parentNode.insertBefore(b, s);})(window.lintrk);
 </script>
-<noscript>
-<img height="1" width="1" style="display:none;" alt=""
-src="https://px.ads.linkedin.com/collect/?pid=9893588&fmt=gif" />
-</noscript>
+<noscript><img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9893588&fmt=gif" /></noscript>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <span class="nav-brand">AI Readiness Assessment</span>
-  <a href="https://reinventops.scoreapp.com/questions" class="nav-link" id="nav-cta">Take the Assessment →</a>
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a href="/" class="brand"><span class="brand-mark">RO</span>ReinventOps</a>
+    <ul class="nav-links">
+      <li class="hide-sm"><a href="#how">How it works</a></li>
+      <li class="hide-sm"><a href="#services">Services</a></li>
+      <li class="hide-sm"><a href="/work/quotedesk/">Results</a></li>
+      <li class="hide-sm"><a href="#about">About</a></li>
+      <li><a href="/book/" class="btn btn-primary" id="nav-cta">Book a call</a></li>
+    </ul>
+  </div>
 </nav>
 
-<!-- HERO -->
+<main>
 <section class="hero">
-  <p class="eyebrow">Free Assessment</p>
-  <h1 class="hero-h1">Your company has an <span class="accent-word">AI identity</span>. Find out what it is.</h1>
-  <p class="hero-sub">
-    Discover where your company truly stands on the AI journey — and get a clear, honest picture of your biggest transformation opportunity.
-  </p>
-  <div class="hero-actions">
-    <a href="https://reinventops.scoreapp.com/questions" class="btn-primary" id="hero-cta">
-      Discover My AI Identity <span class="btn-arrow">→</span>
-    </a>
-    <div class="meta-row">
-      <span class="meta-item">2 minutes</span>
-      <span class="meta-sep" aria-hidden="true"></span>
-      <span class="meta-item">Instant result</span>
-      <span class="meta-sep" aria-hidden="true"></span>
-      <span class="meta-item">Free</span>
+  <div class="wrap">
+    <p class="eyebrow">AI and automation for small and growing businesses</p>
+    <h1>Find the work that eats your week. We&rsquo;ll build the AI that handles it.</h1>
+    <p class="lead">Most teams already use ChatGPT, Copilot or Claude. What&rsquo;s missing is a system, and any proof it&rsquo;s paying off. We find the one workflow costing you the most, put a real number on it, and build the automation that fixes it.</p>
+    <div class="actions">
+      <a href="/book/" class="btn btn-primary" id="hero-cta">Book a free 30-minute call &rarr;</a>
+      <a href="#how" class="btn btn-ghost">See how it works</a>
+    </div>
+    <p class="soft-link">Not ready to talk? <a href="/assessment/" class="text-link" id="hero-assessment">Take the 2-minute AI Readiness Assessment &rarr;</a></p>
+    <div class="hero-proof">
+      <span>Free first call</span><span>Fixed-price builds</span><span>You own every tool we set up</span><span>We&rsquo;ll tell you if it isn&rsquo;t worth doing</span>
     </div>
   </div>
 </section>
 
-<!-- MYSTERY ARCHETYPE CARDS -->
-<section class="mystery">
-  <p class="eyebrow reveal">4 AI readiness identities</p>
-  <div class="archetype-grid reveal" style="transition-delay:0.1s" aria-hidden="true">
-    <div class="archetype-card ac-1"></div>
-    <div class="archetype-card ac-2"></div>
-    <div class="archetype-card ac-3"></div>
-    <div class="archetype-card ac-4"></div>
-  </div>
-  <p class="mystery-caption reveal" style="transition-delay:0.2s">
-    <strong>One of these is yours.</strong><br>
-    The assessment reveals which — and what it means for your company's AI journey.
-  </p>
-</section>
-
-<!-- WHAT YOU'LL DISCOVER -->
-<section class="discover">
-  <div class="discover-inner">
-    <div class="discover-header reveal">
-      <p class="eyebrow">What you'll find out</p>
-      <h2 class="section-title" style="margin-top:0.75rem">Real answers, not a generic report.</h2>
-    </div>
-    <div class="find-grid">
-      <div class="find-card reveal" style="transition-delay:0.05s">
-        <h3 class="find-title">Your AI Readiness Archetype</h3>
-        <p class="find-body">Spectator, Explorer, Builder, or Architect — a clear identity that maps exactly where your company sits on the AI journey, and one that resonates when you share it with your team or leadership.</p>
-      </div>
-      <div class="find-card reveal" style="transition-delay:0.15s">
-        <h3 class="find-title">Two Scores, Not One</h3>
-        <p class="find-body">An AI Readiness Score for how far your company has actually come — and a separate Workflow Opportunity Score for how much value is sitting in the process you name. Where you are, and what's waiting for you.</p>
-      </div>
-      <div class="find-card reveal" style="transition-delay:0.25s">
-        <h3 class="find-title">Your Biggest Workflow Gap</h3>
-        <p class="find-body">The workflow costing your company the most in time, money, or growth — what it plausibly costs you a year, and where AI can realistically move the needle.</p>
-      </div>
+<section class="soft">
+  <div class="wrap">
+    <p class="eyebrow">The problem</p>
+    <h2>Your team uses AI. Nobody can say what it&rsquo;s saving.</h2>
+    <p class="lead">AI adoption has moved faster than the way the work is organized. So the same tasks still get copied, chased and retyped by hand.</p>
+    <div class="grid g3 pains">
+      <div class="pain"><h3>Everyone does it their own way</h3><p>A few people have great prompts. Nobody else knows they exist, and nothing is written down.</p></div>
+      <div class="pain"><h3>The busywork is still there</h3><p>Copying between email, spreadsheets and accounting software. Chasing missing details. Waiting on one person.</p></div>
+      <div class="pain"><h3>No one owns the fix</h3><p>Leadership wants results it can measure, not more training. But there&rsquo;s no plan for which work to fix first.</p></div>
     </div>
   </div>
 </section>
 
-<!-- FOR WHOM + SHAREABILITY -->
-<section class="for-section">
-  <div class="for-inner">
-    <div class="for-left reveal">
-      <p class="eyebrow">Who it's for</p>
-      <h2 class="section-title">Built for the people who make the decisions.</h2>
-      <p>If you lead a team, run a company, or have a say in how your organization works — this is for you. The assessment is calibrated for knowledge-worker businesses navigating real questions about AI adoption.</p>
-      <ul class="audience-list">
-        <li>Founders and CEOs</li>
-        <li>C-Suite and VP-level leaders</li>
-        <li>Department and team leads</li>
-        <li>Operations, technology, and transformation leaders</li>
-      </ul>
+<section id="who">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Who we help</p>
+      <h2>Two kinds of businesses. The same problem underneath.</h2>
     </div>
-    <div class="share-panel reveal" style="transition-delay:0.15s">
-      <h3 class="share-panel-title">Results built to travel.</h3>
-      <p>Your AI readiness identity is designed to share — with your leadership team, your direct reports, or anyone else who should see where your company stands. Drop it in Slack. Bring it to your next all-hands. Send it to a peer and compare.</p>
-      <div class="share-tags">
-        <span class="share-tag">Share with your team</span>
-        <span class="share-tag">Forward to leadership</span>
-        <span class="share-tag">Compare with peers</span>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Growing teams</h3>
+        <p>Companies where work passes through several hands.</p>
+        <ul>
+          <li>The team uses AI tools, but there&rsquo;s no shared system</li>
+          <li>A task repeats daily or weekly across several people</li>
+          <li>Leadership wants a number, not another workshop</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Owner-run businesses</h3>
+        <p>Shops and firms where everything lands on one desk.</p>
+        <ul>
+          <li>Hours go to quotes, intake, follow-up, invoicing or client messages</li>
+          <li>Growth is capped because everything runs through you</li>
+          <li>You want it built for you, not a list of tools to figure out</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="final-cta" id="quiz">
-  <div class="final-glow" aria-hidden="true"></div>
-  <h2 class="cta-h2 reveal">Ready to find out where you stand?</h2>
-  <p class="reveal" style="transition-delay:0.1s">
-    A clear picture of your company's AI identity — and what's waiting on the other side.
-  </p>
-  <div class="hero-actions reveal" style="transition-delay:0.2s; opacity:1; animation:none;">
-    <a href="https://reinventops.scoreapp.com/questions" class="btn-primary" id="bottom-cta">
-      Take the Assessment <span class="btn-arrow">→</span>
-    </a>
-    <div class="meta-row">
-      <span class="meta-item">2 minutes</span>
-      <span class="meta-sep" aria-hidden="true"></span>
-      <span class="meta-item">Free</span>
+<section class="soft" id="results">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Recent work</p>
+      <h2>What a first project looks like</h2>
+    </div>
+    <div class="feature">
+      <div>
+        <span class="tag">Case study &middot; Custom apparel</span>
+        <h3 style="font-size:1.7rem">QuoteDesk: quote requests answered without retyping a single price</h3>
+        <p style="color:var(--ink-2);margin-top:10px">An owner-run T-shirt and embroidery shop was spending hours a week pricing quotes by hand. Now every request is read, priced with the owner&rsquo;s own formula, and waiting for a one-word approval. Nothing goes out until he says so.</p>
+        <a href="/work/quotedesk/" class="btn btn-ghost" style="margin-top:22px" id="home-case-study">Read the case study &rarr;</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">3&ndash;4 hrs</div><div class="lbl">a week the owner spent on quotes before</div></div>
+        <div class="stat"><div class="num">1 word</div><div class="lbl">to approve a quote and send it</div></div>
+        <div class="stat"><div class="num">5,370</div><div class="lbl">supplier styles priced by his rules, not by AI</div></div>
+        <div class="stat"><div class="num"><span class="ph">[X] hrs</span></div><div class="lbl">a week back during the pilot</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <p>AI Readiness Assessment &nbsp;·&nbsp; Results delivered instantly</p>
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>Find it. Price it. Build it. Prove it.</h2>
+      <p class="lead">One workflow at a time, with a number attached, so you always know what you&rsquo;re paying for and what it&rsquo;s worth.</p>
+    </div>
+    <div class="grid g4 steps">
+      <div class="step"><p class="when">30 minutes, free</p><h3>Find</h3><p>A call about the work that eats your week. You leave knowing whether it&rsquo;s worth fixing, either way.</p></div>
+      <div class="step"><p class="when">1&ndash;2 weeks</p><h3>Price</h3><p>The Workflow Diagnostic: we map the process, work out what it costs you a year, and hand you a fixed-price build plan.</p></div>
+      <div class="step"><p class="when">Fixed price</p><h3>Build</h3><p>We build it on the tools you already use, test it on your real work, and set it up under your accounts.</p></div>
+      <div class="step"><p class="when">30-day pilot</p><h3>Prove</h3><p>Weekly check-ins and a simple dashboard. We measure hours and turnaround against where you started.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What we build</p>
+      <h2>Work that repeats every week, handled</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card ba"><h3>Quotes and estimates</h3><p class="before"><b>Before</b>Look up costs, apply your margins, type the quote, retype it in your accounting software.</p><p class="after"><b>After</b>Priced by your rules and waiting for your OK.</p></div>
+      <div class="card ba"><h3>Client intake</h3><p class="before"><b>Before</b>Back-and-forth emails to get the details you need to start.</p><p class="after"><b>After</b>One reply that asks only for what&rsquo;s missing.</p></div>
+      <div class="card ba"><h3>Document chasing</h3><p class="before"><b>Before</b>Reminder after reminder for the same forms and files.</p><p class="after"><b>After</b>Polite follow-ups on a schedule, and a list of who&rsquo;s still outstanding.</p></div>
+      <div class="card ba"><h3>Lead follow-up</h3><p class="before"><b>Before</b>Inquiries sit in the inbox until someone has time.</p><p class="after"><b>After</b>A same-day reply and a reminder if they go quiet.</p></div>
+      <div class="card ba"><h3>Invoicing handoffs</h3><p class="before"><b>Before</b>The same job typed into email, a spreadsheet and QuickBooks.</p><p class="after"><b>After</b>Entered once, carried through.</p></div>
+      <div class="card ba"><h3>Status and reporting</h3><p class="before"><b>Before</b>Someone pulls numbers together every Friday.</p><p class="after"><b>After</b>A dashboard that updates itself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Ways to work with us</p>
+      <h2>Start small. Pay for proof.</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card offer">
+        <h3>Discovery call</h3>
+        <p class="price">Free</p>
+        <p>30 minutes on the work that eats your week. We&rsquo;ll tell you straight if it isn&rsquo;t worth doing.</p>
+        <a href="/book/" class="card-link" data-cta="offer-call">Book a call &rarr;</a>
+      </div>
+      <div class="card offer highlight">
+        <span class="badge">Most start here</span>
+        <h3>Workflow Diagnostic</h3>
+        <p class="price">From <span class="ph">$[X]</span></p>
+        <p>1&ndash;2 weeks. A map of the workflow, what it costs you each year, and a fixed-price build plan. The fee is credited toward your build.</p>
+        <a href="/book/" class="card-link" data-cta="offer-diagnostic">Start with a call &rarr;</a>
+      </div>
+      <div class="card offer">
+        <h3>Build and pilot</h3>
+        <p class="price">From <span class="ph">$[X]</span></p>
+        <p>We build it, test it on your real work, train your team, and run a 30-day pilot with weekly check-ins. You own every account and tool.</p>
+        <a href="/work/quotedesk/" class="card-link" data-cta="offer-build">See an example build &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Who you&rsquo;ll work with</p>
+      <h2>Two founders, on every project</h2>
+    </div>
+    <div class="grid g2">
+      <div class="founder"><div class="avatar">AI</div><div><h3>Arielle Israel</h3><p class="muted">Co-founder</p><p style="color:var(--ink-2);margin-top:8px"><span class="ph">[Two sentences: background, and what you do on a project.]</span></p></div></div>
+      <div class="founder"><div class="avatar">UI</div><div><h3>Uzziah Israel</h3><p class="muted">Co-founder</p><p style="color:var(--ink-2);margin-top:8px"><span class="ph">[Two sentences: background, and what he does on a project.]</span></p></div></div>
+    </div>
+    <p class="promise">&ldquo;Every project starts with a free call, and you leave it knowing whether it&rsquo;s worth pursuing, either way.&rdquo;</p>
+    <p class="muted" style="margin-top:12px">Based in Central Texas. We work with teams anywhere, and come on-site for local businesses.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div><h3>Want to see where you stand first?</h3><p>The AI Readiness Assessment takes 2 minutes and gives you an instant result.</p></div>
+      <a href="/assessment/" class="btn btn-ghost" id="band-assessment">Take the assessment &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <div class="section-head center"><p class="eyebrow">Questions</p><h2>Before you book</h2></div>
+    <div class="faq" style="max-width:820px;margin:0 auto">
+      <details><summary>What does it cost?</summary><p>The first call is free. The Workflow Diagnostic is a fixed fee, credited toward your build. Builds are quoted at a fixed price before we start, so there are no open-ended hours.</p></details>
+      <details><summary>How long does it take?</summary><p>It depends on the workflow. The diagnostic takes 1&ndash;2 weeks, and it ends with a build timeline and a fixed price, so you know both before you commit. Every build is followed by a 30-day pilot.</p></details>
+      <details><summary>Do we need new software?</summary><p>Usually not. We build on what you already use, like Outlook or Gmail, QuickBooks and your website forms, and add only small tools where they&rsquo;re needed.</p></details>
+      <details><summary>Who owns it, and is our data safe?</summary><p>You do. Every account is set up in your name, and we work as users you can remove. Where numbers matter, like prices, they come from your rules in code, not from AI guesses. Nothing reaches a customer until you approve it.</p></details>
+      <details><summary>What happens on the call?</summary><p>We ask what keeps eating your team&rsquo;s time, how often it happens and who&rsquo;s involved. If it&rsquo;s worth fixing, we&rsquo;ll suggest a diagnostic. If it isn&rsquo;t, we&rsquo;ll say so and point you somewhere useful.</p></details>
+      <details><summary>Do you do AI training or workshops?</summary><p>No. We fix specific workflows and measure the result. If you want a tool list or a workshop, we&rsquo;re not the right fit.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap center">
+    <h2>What&rsquo;s the one task you&rsquo;d hand off tomorrow?</h2>
+    <p class="lead">Tell us about it on a free 30-minute call. We&rsquo;ll tell you what it&rsquo;s costing you and whether it&rsquo;s worth fixing.</p>
+    <div class="actions" style="justify-content:center">
+      <a href="/book/" class="btn btn-primary" id="bottom-cta">Book a free 30-minute call &rarr;</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a href="/" class="brand"><span class="brand-mark">RO</span>ReinventOps Group</a>
+      <p>We find the workflow costing your business the most, put a real number on it, and build the AI and automation that fixes it.</p>
+      <p style="margin-top:12px">Based in Central Texas. Working with teams anywhere.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="/#how">How it works</a>
+      <a href="/#services">Services</a>
+      <a href="/work/quotedesk/">QuoteDesk case study</a>
+      <a href="/assessment/">AI Readiness Assessment</a>
+      <a href="/partners/">Partner program</a>
+    </div>
+    <div>
+      <h4>Talk to us</h4>
+      <a href="/book/" data-cta="footer">Book a free 30-minute call</a>
+      <a href="mailto:arielle@reinventops.com">arielle@reinventops.com</a>
+      <a href="mailto:uzziah@reinventops.com">uzziah@reinventops.com</a>
+    </div>
+    <p class="legal">&copy; 2026 ReinventOps Group. Uzziah and Arielle Israel, co-founders.</p>
+  </div>
 </footer>
-
-<script>
-  // Scroll-reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in-view');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.18 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  // Nav background on scroll
-  const nav = document.querySelector('nav');
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY > 60;
-    nav.style.backdropFilter = scrolled ? 'blur(14px)' : 'none';
-    nav.style.webkitBackdropFilter = scrolled ? 'blur(14px)' : 'none';
-    nav.style.background = scrolled
-      ? 'color-mix(in srgb, var(--bg) 85%, transparent)'
-      : 'transparent';
-  }, { passive: true });
-
-  // Forward inbound tracking parameters to the assessment.
-  // LinkedIn ads land here carrying utm_* and ad params; the assessment links are
-  // hard-coded, so without this every tracking value dies on the click through to
-  // ScoreApp and the lead record cannot be attributed to an ad. No-op for organic
-  // visitors. Selector-based so links added later are covered automatically.
-  (function () {
-    var q = window.location.search;
-    if (!q || q.length < 2) return;
-    var incoming = new URLSearchParams(q);
-    document.querySelectorAll('a[href*="scoreapp.com"]').forEach(function (a) {
-      try {
-        var u = new URL(a.href);
-        incoming.forEach(function (v, k) { u.searchParams.set(k, v); });
-        a.href = u.toString();
-      } catch (e) { /* leave the link untouched if it cannot be parsed */ }
-    });
-  })();
-
-  // Assessment CTA click tracking.
-  // Leaving this page for ScoreApp is the single decision the landing page asks
-  // for, so that click is the first real drop-off point. Each click fires two
-  // events: one to GA4 (page views vs. clicks, split by ad and by which CTA), and
-  // one to LinkedIn (so cost per click-through-to-assessment sits next to ad spend
-  // in Campaign Manager, per ad, without cross-referencing two reports).
-  // MUST stay below the forwarding block above so a.href is already the final URL.
-  (function () {
-    // SETUP: create a second conversion action in Campaign Manager
-    // (Analyze -> Conversion tracking -> Create -> Website conversion -> Event-specific
-    //  pixel), name it "Clicked Assessment CTA", then paste its Conversion ID here as a
-    // number, e.g. var LI_CTA_CONVERSION_ID = 1234567;
-    // While it is null the LinkedIn half is skipped and GA4 still records the click.
-    var LI_CTA_CONVERSION_ID = null;
-
-    document.querySelectorAll('a[href*="scoreapp.com"]').forEach(function (a) {
-      a.addEventListener('click', function () {
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', 'assessment_cta_click', {
-            cta_location: a.id || 'unlabelled',
-            link_url: a.href,
-            transport_type: 'beacon'
-          });
-        }
-        if (LI_CTA_CONVERSION_ID && typeof window.lintrk === 'function') {
-          window.lintrk('track', { conversion_id: LI_CTA_CONVERSION_ID });
-        }
-      }, { passive: true });
-    });
-  })();
-</script>
-
+<div class="mobile-cta"><a href="/book/" class="btn btn-primary" id="mobile-cta">Book a free 30-minute call</a></div>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
