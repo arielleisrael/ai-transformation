@@ -150,10 +150,10 @@ section.soft .card { background: #fff; }
 .flow div { background: var(--bg-soft); border-radius: 10px; padding: 14px; font-size: 0.88rem; color: var(--ink-2); }
 .flow div b { display: block; color: var(--teal); font-size: 0.95rem; margin-bottom: 4px; }
 @media (max-width: 760px) { .flow { grid-template-columns: 1fr; } }
-.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 40px; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 40px; }
 .facts div { font-size: 0.9rem; color: var(--ink-2); }
 .facts b { display: block; color: var(--ink); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; }
-@media (max-width: 640px) { .facts { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; } }
 .compare { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 0.95rem; }
 .compare th, .compare td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .compare th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
