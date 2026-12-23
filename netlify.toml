@@ -4,3 +4,9 @@
 
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/assessment/*"
+  to = "/book/"
+  status = 301
+  force = true
