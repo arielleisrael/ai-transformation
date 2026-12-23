@@ -166,14 +166,7 @@ section.soft .card { background: #fff; }
 .book-list li::before { content: "✓"; position: absolute; left: 0; top: 12px; color: var(--teal-2); font-weight: 700; }
 
 /* Footer */
-.site-footer { background: #0B2E29; color: rgba(255,255,255,0.75); padding: 56px 0 40px; font-size: 0.93rem; }
-.site-footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
-.site-footer h4 { color: #fff; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
-.site-footer a { color: rgba(255,255,255,0.8); text-decoration: none; display: block; margin-bottom: 8px; }
-.site-footer a:hover { color: #fff; }
-.site-footer .brand { color: #fff; margin-bottom: 12px; }
-.site-footer .legal { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 20px; font-size: 0.82rem; color: rgba(255,255,255,0.55); }
-@media (max-width: 760px) { .site-footer .wrap { grid-template-columns: 1fr; } }
+.site-footer { background: #0B2E29; color: rgba(255,255,255,0.75); padding: 28px 0; font-size: 0.88rem; text-align: center; }
 
 /* Mobile sticky CTA */
 .mobile-cta { display: none; }
