@@ -168,6 +168,15 @@ section.soft .card { background: #fff; }
 /* Footer */
 .site-footer { background: #0B2E29; color: rgba(255,255,255,0.75); padding: 28px 0; font-size: 0.88rem; text-align: center; }
 
+.footer-links { margin-top: 6px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
+.site-footer a { color: rgba(255,255,255,0.9); }
+
+/* Privacy and terms */
+.legal h1 { margin-bottom: 14px; }
+.legal h2 { font-size: 1.5rem; margin: 40px 0 12px; }
+.legal strong { color: var(--ink); }
+body:has(.legal) { padding-bottom: 0; } /* no sticky call bar on these pages */
+
 /* Mobile sticky CTA */
 .mobile-cta { display: none; }
 @media (max-width: 640px) {
